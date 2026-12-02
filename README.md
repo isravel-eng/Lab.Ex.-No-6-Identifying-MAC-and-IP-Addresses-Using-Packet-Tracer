@@ -10,6 +10,9 @@ ________________________________________
 •	PCs, switches, router, hub, and wireless access point (as per given setup)<br>
 ________________________________________
 # Network Topology Diagram
+
+<img width="1917" height="1075" alt="image" src="https://github.com/user-attachments/assets/a0433457-334c-4d00-920e-1959f982b72e" />
+
 # Description:
 •	The topology contains a local network (172.16.31.0/24) connected to a remote network (10.10.10.0/24) via a router.<br>
 •	Devices include PCs, switches, hub, and wireless AP.<br>
