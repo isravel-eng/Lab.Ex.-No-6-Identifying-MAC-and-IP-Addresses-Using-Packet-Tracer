@@ -1,5 +1,5 @@
 # Ex. No: 6 Identifying MAC and IP Addresses Using Packet Tracer
-# Date:
+# Date: 02-12-2026
 ________________________________________
 # Objective
 To use Cisco Packet Tracer simulation mode to capture and analyze MAC and IP address information for both local and remote network communication.
@@ -49,8 +49,18 @@ Switch1	000C:85CC:1DA7	00D0:D311:C788	N/A	N/A<br>
 ________________________________________
 # Output (Screenshots)
 •	PDU details for local communication<br>
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/145cbe7f-89e3-411a-ba50-71f4d0a428cf" />
+
 •	PDU details for remote communication<br>
+
+<img width="1917" height="1077" alt="image" src="https://github.com/user-attachments/assets/90d6ee0d-ec2f-4675-9478-4cc38d5cfabd" />
+
+
 •	Tables showing MAC/IP changes through each device<br>
+
+<img width="968" height="262" alt="image" src="https://github.com/user-attachments/assets/cb1291b8-2fec-4210-ac86-595c1f72adb3" />
+
 ________________________________________
 # Result
 Successfully captured and analyzed MAC and IP addresses for both local and remote communications. Verified that MAC addresses change at each hop while IP addresses remain constant from source to destination.
